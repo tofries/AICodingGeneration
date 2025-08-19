@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: ai-coding-generation
+server:
+  port: 8111
+  servlet:
+    context-path: /api
